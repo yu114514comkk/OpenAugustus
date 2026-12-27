@@ -1,3 +1,8 @@
+# Run
+
+Download the Releases
+Look readmebeforerun.txt and Run runaugustus.bat to start OpenAugustus
+
 # OpenAugustus
 
 Complete, compilable, semantically cleaned pure-Java (JDK 8) source reconstruction of **Augustus b4.23.3** (Minecraft 1.8.8/1.8.9 + OptiFine HD U M5 + ShadersMod + Baritone 1.2.19 + WDL 1.8.9 + JLayer 1.0.1 + TheAltening + ViaVersion 5.7.1 / ViaBackwards / ViaRewind / ViaAprilFools / ViaLegacy + ElectricLauncher).
