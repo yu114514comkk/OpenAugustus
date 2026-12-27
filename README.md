@@ -1,6 +1,12 @@
+# Language
+
+[English](https://github.com/yu114514comkk/OpenAugustus/blob/main/README.md)
+[中文(Chinese)](https://github.com/yu114514comkk/OpenAugustus/blob/main/README_ZH.MD)
+
 # Run
 
 Download the Releases
+
 Look readmebeforerun.txt and Run runaugustus.bat to start OpenAugustus
 
 # OpenAugustus
