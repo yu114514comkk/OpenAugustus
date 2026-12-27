@@ -6,6 +6,7 @@
 # Run
 
 下载 Releases
+
 查看 readmebeforerun.txt 并运行 runaugustus.bat 启动 OpenAugustus
 
 # OpenAugustus
