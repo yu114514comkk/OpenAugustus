@@ -1,3 +1,7 @@
+#Warning
+
+Warning: The source openaugustus.zip has no natives; updated.
+
 # Language
 
 [English](https://github.com/yu114514comkk/OpenAugustus/blob/main/README.md)
