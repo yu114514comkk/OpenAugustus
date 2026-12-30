@@ -1,3 +1,7 @@
+# Warning
+
+警告：源openaugustus.zip没有navites，已更新
+
 # Language
 
 [English](https://github.com/yu114514comkk/OpenAugustus/blob/main/README.md)
